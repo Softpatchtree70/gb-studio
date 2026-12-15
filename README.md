@@ -74,3 +74,4 @@ Plugins can hook build events and patch output files after compilation. Anything
 Gb Studio is an independent project and is not affiliated with or endorsed by Nintendo. Game Boy and Game Boy Color are trademarks of Nintendo. ROM builds produced with this software are for personal and educational use.
 
 <!-- m:0444130304 -->
+
